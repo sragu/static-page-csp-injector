@@ -29,13 +29,11 @@ fs.readdir(distDir, (err, files) => {
         scripts.each((i, el) => {
           const hash = createCspHash($(el).html());
           scriptHashes.push(hash);
-          $(el).attr('nonce', 'random-nonce'); // Nonce must be random
         });
 
         styles.each((i, el) => {
           const hash = createCspHash($(el).html());
           styleHashes.push(hash);
-          $(el).attr('nonce', 'random-nonce'); // Nonce must be random
         });
 
         const csp = `script-src 'self' ${scriptHashes.join(' ')}; style-src 'self' ${styleHashes.join(' ')}`;
