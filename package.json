@@ -1,0 +1,17 @@
+{
+  "name": "csp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postbuild": "node csp-hash-generator.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@localnerve/csp-hashes": "^5.1.2",
+    "cheerio": "^1.1.2"
+  }
+}
